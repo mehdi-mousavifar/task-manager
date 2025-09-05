@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+*.env
+*.env.*
+!*.env.example   # keep example env files in git
+
+# Django stuff
+*.log
+db.sqlite3
+media/
+staticfiles/
+static/
+*.pot
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Coverage / testing
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+
+# Migration caches
+*.mo
+
+# Type checker
+.dmypy.json
+dmypy.json
